@@ -1,0 +1,4 @@
+com\mycompany\cvform\controller\CVServlet.class
+com\mycompany\cvform\resources\JakartaEE10Resource.class
+com\mycompany\cvform\JakartaRestConfiguration.class
+com\mycompany\cvform\model\CV.class
